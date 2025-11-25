@@ -1,0 +1,434 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact Land Clearing and Yard Maintenance Crew for the best lawn care service in Bronx, NY. Call 347-471-2409 for lawn cutting, leaf service, land clearing, and yard maintenance.">
+    <title>Contact Us - Best Lawn Care Service in Bronx, NY | Land Clearing and Yard Maintenance Crew</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.8;
+            color: #333;
+            background-color: #f9f9f9;
+        }
+
+        header {
+            background-color: #fff;
+            position: fixed;
+            top: 0;
+            width: 100%;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            z-index: 1000;
+        }
+
+        .header-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 15px 20px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+        }
+
+        .logo img {
+            height: 60px;
+            width: auto;
+        }
+
+        nav {
+            display: flex;
+            gap: 25px;
+            flex-wrap: wrap;
+        }
+
+        nav a {
+            color: #0000EE;
+            text-decoration: underline;
+            font-weight: 500;
+            transition: opacity 0.3s;
+        }
+
+        nav a:hover {
+            opacity: 0.7;
+        }
+
+        .hero {
+            margin-top: 100px;
+            background: linear-gradient(135deg, #2c5f2d 0%, #97bc62 100%);
+            color: white;
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 2.5em;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+
+        .hero p {
+            font-size: 1.2em;
+            margin-bottom: 30px;
+        }
+
+        .cta-button {
+            display: inline-block;
+            background-color: #ff6b35;
+            color: white;
+            padding: 15px 40px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            font-size: 1.1em;
+            transition: background-color 0.3s;
+            margin: 10px;
+        }
+
+        .cta-button:hover {
+            background-color: #e55a2b;
+        }
+
+        .phone-link {
+            color: #0000EE;
+            text-decoration: underline;
+            font-weight: bold;
+            font-size: 1.3em;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        .content-section {
+            background-color: white;
+            padding: 40px;
+            margin-bottom: 30px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            color: #2c5f2d;
+            font-size: 2em;
+            margin-bottom: 20px;
+            border-bottom: 3px solid #97bc62;
+            padding-bottom: 10px;
+        }
+
+        h3 {
+            color: #2c5f2d;
+            font-size: 1.5em;
+            margin: 25px 0 15px 0;
+        }
+
+        p {
+            margin-bottom: 20px;
+        }
+
+        ul {
+            list-style: none;
+            margin: 20px 0;
+        }
+
+        ul li {
+            padding: 10px 0;
+            padding-left: 25px;
+            position: relative;
+        }
+
+        ul li:before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: #2c5f2d;
+            font-weight: bold;
+            font-size: 1.2em;
+        }
+
+        .contact-info {
+            background-color: #f0f7f0;
+            padding: 30px;
+            border-radius: 8px;
+            margin: 30px 0;
+        }
+
+        .contact-info p {
+            margin-bottom: 15px;
+            font-size: 1.1em;
+        }
+
+        .contact-info strong {
+            color: #2c5f2d;
+        }
+
+        .map-container {
+            margin: 30px 0;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+
+        .map-container iframe {
+            width: 100%;
+            height: 450px;
+            border: none;
+        }
+
+        .blogger-container {
+            margin: 30px 0;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+
+        .social-media {
+            text-align: center;
+            padding: 40px 20px;
+            background-color: white;
+            border-radius: 8px;
+            margin: 30px 0;
+        }
+
+        .social-media h3 {
+            margin-bottom: 25px;
+        }
+
+        .social-icons {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+        }
+
+        .social-icons a {
+            display: inline-block;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            background-color: #2c5f2d;
+            color: white;
+            text-align: center;
+            line-height: 50px;
+            font-size: 24px;
+            transition: transform 0.3s, background-color 0.3s;
+            text-decoration: none;
+        }
+
+        .social-icons a:hover {
+            transform: scale(1.1);
+            background-color: #97bc62;
+        }
+
+        .faq {
+            margin-top: 30px;
+        }
+
+        .faq-item {
+            margin-bottom: 25px;
+        }
+
+        .faq-item h4 {
+            color: #2c5f2d;
+            margin-bottom: 10px;
+            font-size: 1.2em;
+        }
+
+        footer {
+            background-color: #2c5f2d;
+            color: white;
+            text-align: center;
+            padding: 30px 20px;
+            margin-top: 50px;
+        }
+
+        footer p {
+            margin: 10px 0;
+        }
+
+        footer a {
+            color: #97bc62;
+            text-decoration: underline;
+        }
+
+        .highlight-box {
+            background-color: #fff8dc;
+            border-left: 5px solid #ff6b35;
+            padding: 20px;
+            margin: 25px 0;
+        }
+
+        @media (max-width: 768px) {
+            .header-container {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            nav {
+                margin-top: 15px;
+                justify-content: center;
+            }
+
+            .hero h1 {
+                font-size: 1.8em;
+            }
+
+            .content-section {
+                padding: 25px;
+            }
+
+            h2 {
+                font-size: 1.6em;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="header-container">
+            <div class="logo">
+                <img src="https://www.mmtreecutting.com/images/logo.png" alt="Land Clearing and Yard Maintenance Crew Logo">
+            </div>
+            <nav>
+                <a href="http://www.mmtreecutting.com">Home</a>
+                <a href="http://www.mmtreecutting.com">Services</a>
+                <a href="http://www.mmtreecutting.com">About</a>
+                <a href="#contact">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <div class="hero">
+        <h1>Get in Touch with the Best Lawn Care Service in Bronx, NY</h1>
+        <p>Professional Lawn Cutting, Leaf Service, Land Clearing & Yard Maintenance</p>
+        <a href="tel:3474712409" class="cta-button">Call Now: 347-471-2409</a>
+        <a href="http://www.mmtreecutting.com" class="cta-button">Get a Free Quote</a>
+    </div>
+
+    <div class="container">
+        <div class="content-section" id="contact">
+            <h2>Contact Land Clearing and Yard Maintenance Crew</h2>
+            <p>You deserve a lawn that looks pristine all year round. At <strong>Land Clearing and Yard Maintenance Crew</strong>, we provide professional lawn care service, land clearing, and yard maintenance solutions tailored to your needs in Bronx, NY.</p>
+            
+            <p>Whether you need lawn cutting, leaf service, or comprehensive lawn maintenance, our team is ready to help you transform your outdoor space.</p>
+
+            <div class="contact-info">
+                <p><strong>Business Name:</strong> Land Clearing and Yard Maintenance Crew</p>
+                <p><strong>Address:</strong> 1976 Crotona Pkwy Suite 404, Bronx, NY 10460</p>
+                <p><strong>Phone:</strong> <a href="tel:3474712409" class="phone-link">347-471-2409</a></p>
+                <p><strong>Website:</strong> <a href="http://www.mmtreecutting.com">www.mmtreecutting.com</a></p>
+            </div>
+
+            <h3>Why Choose Us for Your Lawn Care Needs?</h3>
+            <p>When you search for "lawn care service near me" or "best lawn cutting near me," you want a crew that delivers results. Here's what sets us apart:</p>
+
+            <h3>Our Services Include:</h3>
+            <ul>
+                <li><strong>Lawn Care Service</strong> – Complete care for residential and commercial properties</li>
+                <li><strong>Lawn Cutting</strong> – Precision mowing that keeps your grass healthy and even</li>
+                <li><strong>Leaf Service</strong> – Seasonal cleanup to keep your yard looking fresh</li>
+                <li><strong>Land Clearing</strong> – Professional removal of brush, debris, and overgrowth</li>
+                <li><strong>Yard Maintenance</strong> – Regular upkeep so you never have to worry</li>
+                <li><strong>Lawn Maintenance</strong> – Fertilization, aeration, and weed control</li>
+                <li><strong>Grass Cutting</strong> – Fast, reliable service when you need it most</li>
+                <li><strong>Lawn Mowing</strong> – Scheduled visits to maintain your landscape</li>
+                <li><strong>Lawn Cleanup</strong> – Post-storm and seasonal debris removal</li>
+                <li><strong>Lawn Treatment</strong> – Targeted solutions for healthier turf</li>
+                <li><strong>Lawn Renovation</strong> – Transform tired lawns into lush greenery</li>
+                <li><strong>Landscaping Services</strong> – Design and installation for beautiful outdoor spaces</li>
+            </ul>
+
+            <p>We serve both residential lawn care and commercial lawn care clients throughout Bronx, NY. Our lawn care professionals bring years of experience and a commitment to excellence on every job.</p>
+        </div>
+
+        <div class="content-section">
+            <h2>Find Us on the Map</h2>
+            <p>We proudly serve the Bronx, NY area with the best lawn care service and yard maintenance solutions. Visit us or schedule a service call today.</p>
+            
+            <div class="map-container">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d3018.3175916531873!2d-73.8849528!3d40.8429505!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c677d4baf33291%3A0x63a09eb6fa6d2a29!2sLand%20Clearing%20and%20Yard%20Maintenance%20Crew!5e0!3m2!1sen!2s!4v1764057292414!5m2!1sen!2s" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+        </div>
+
+        <div class="content-section">
+            <h2>How to Reach Our Team</h2>
+            <p>Getting started is easy. You can contact us in three simple ways:</p>
+
+            <h3>Call Us Directly</h3>
+            <p>Speak with our team at <a href="tel:3474712409" class="phone-link">347-471-2409</a>. We answer questions, provide free estimates, and schedule appointments quickly.</p>
+
+            <h3>Visit Our Website</h3>
+            <p>Browse our full range of services at <a href="http://www.mmtreecutting.com">www.mmtreecutting.com</a>. You can request a quote online or learn more about what makes us the best lawn care service near you.</p>
+
+            <h3>Stop By Our Office</h3>
+            <p>Come visit us at 1976 Crotona Pkwy Suite 404 in Bronx, NY. Our team is happy to discuss your lawn maintenance and land clearing needs in person.</p>
+
+            <div class="highlight-box">
+                <p><strong>Serving Bronx, NY with Professional Lawn Care</strong></p>
+                <p>Bronx, NY homeowners and businesses trust us for reliable yard maintenance and land clearing. We understand the unique needs of properties in this area. From spring lawn renovation to fall leaf service, we deliver results that exceed expectations.</p>
+                <p>When you search for "best lawn mowing near me" or "yard maintenance near me," you'll find that our reputation speaks for itself. We're not just another grass cutting company. We're your partners in keeping your property beautiful and well-maintained.</p>
+            </div>
+        </div>
+
+        <div class="content-section">
+            <h2>Latest Articles & Tips</h2>
+            <p>Check out our latest lawn care tips, seasonal advice, and industry insights:</p>
+            <div class="blogger-container">
+                <iframe src="https://landcrewny0.blogspot.com/" width="100%" height="600" frameborder="0"></iframe>
+            </div>
+        </div>
+
+        <div class="content-section faq">
+            <h2>Frequently Asked Questions</h2>
+            
+            <div class="faq-item">
+                <h4>Do you offer free estimates?</h4>
+                <p>Yes. Call us at <a href="tel:3474712409" class="phone-link">347-471-2409</a> for a no-obligation quote on any of our services including lawn treatment, lawn cleanup, and landscaping services.</p>
+            </div>
+
+            <div class="faq-item">
+                <h4>What areas do you serve?</h4>
+                <p>We provide the best land clearing near me and lawn care service throughout Bronx, NY and surrounding neighborhoods.</p>
+            </div>
+
+            <div class="faq-item">
+                <h4>Do you handle commercial properties?</h4>
+                <p>Absolutely. Our commercial lawn care services keep business properties looking professional and inviting.</p>
+            </div>
+
+            <div class="faq-item">
+                <h4>Can I schedule regular visits?</h4>
+                <p>Yes. We offer recurring lawn maintenance plans for both residential and commercial clients who want consistent care.</p>
+            </div>
+        </div>
+
+        <div class="content-section" style="text-align: center; background: linear-gradient(135deg, #2c5f2d 0%, #97bc62 100%); color: white;">
+            <h2 style="color: white; border-bottom: 3px solid white;">Ready to Experience the Best Lawn Care Service in Bronx, NY?</h2>
+            <p style="font-size: 1.2em;">Your search for "lawn cutting near me" or "best leaf service near me" ends here. Our crew delivers exceptional results with every visit. We take pride in being known as the best yard maintenance and land clearing team in Bronx, NY.</p>
+            <p style="font-size: 1.2em;">Don't settle for an average lawn when you can have an exceptional one.</p>
+            <a href="tel:3474712409" class="cta-button">Call Now: 347-471-2409</a>
+            <a href="http://www.mmtreecutting.com" class="cta-button">Get Your Free Quote</a>
+            <p style="font-size: 1.3em; margin-top: 30px; font-weight: bold;">What's stopping you from having the lawn you've always wanted?</p>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2024 Land Clearing and Yard Maintenance Crew. All Rights Reserved.</p>
+        <p>1976 Crotona Pkwy Suite 404, Bronx, NY 10460 | <a href="tel:3474712409">347-471-2409</a></p>
+        <p><a href="http://www.mmtreecutting.com">www.mmtreecutting.com</a></p>
+        <p>Best Lawn Care Service | Lawn Cutting | Leaf Service | Land Clearing | Yard Maintenance in Bronx, NY</p>
+    </footer>
+
+</body>
+</html>
